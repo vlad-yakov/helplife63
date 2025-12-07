@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noble Finances</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500&family=DM+Sans:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:Header */
+.header-section {
+  background-color: var(--color-primary-light);
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-logo img {
+  width: 120px; /* Adjusted for reasonable logo size */
+  height: auto;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  font-family: var(--font-work-sans);
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--color-primary-dark);
+  letter-spacing: -0.54px;
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .header-nav {
+    flex-direction: column;
+    width: 100%;
+    align-items: stretch;
+    text-align: center;
+  }
+}
+
+/* CSS for section section:Hero */
+.hero-section {
+  background-color: var(--color-primary-light);
+  padding-top: 100px;
+  padding-bottom: 100px;
+  border-radius: 0 0 16px 16px;
+  overflow: hidden;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 690px;
+}
+
+.hero-title {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 1;
+  letter-spacing: -6.4px;
+  color: var(--color-primary-dark);
+  margin-bottom: 26px; /* 50px gap - 24px gap */
+}
+
+.hero-subtitle {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+  color: var(--color-primary-dark);
+}
+
+.hero-btn {
+  align-self: flex-start;
+  margin-top: 26px; /* 50px gap */
+}
+
+.hero-image-wrapper {
+  flex-shrink: 0;
+}
+
+.hero-image {
+  width: 429px;
+  height: 411px;
+}
+
+@media (max-width: 1024px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-content {
+    align-items: center;
+  }
+  .hero-btn {
+    align-self: center;
+  }
+  .hero-title {
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .hero-title {
+    font-size: 48px;
+    letter-spacing: -3px;
+  }
+}
+
+/* CSS for section section:Services */
+.services-section {
+  padding-top: 120px;
+  padding-bottom: 100px;
+}
+
+.services-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 28px;
+  margin-bottom: 106px;
+}
+
+.services-intro-label {
+  font-family: var(--font-dm-sans);
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: -0.3px;
+  color: var(--color-primary-dark);
+}
+
+.services-intro-title {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 1.05;
+  letter-spacing: -4.2px;
+  color: var(--color-primary-dark);
+  max-width: 860px;
+}
+
+.services-intro-subtitle {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: -0.72px;
+  color: var(--color-primary-dark);
+}
+
+.services-cards-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.service-card {
+  background-color: var(--color-accent);
+  border-radius: 20px;
+  padding: 80px;
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+.service-card.card-reverse {
+  flex-direction: row-reverse;
+}
+
+.service-card-image-wrapper {
+  flex-shrink: 0;
+}
+
+.service-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.service-card-title {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.05;
+  letter-spacing: -1.8px;
+  color: var(--color-primary-dark);
+}
+
+.service-card-description {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+  color: var(--color-primary-dark);
+  margin-top: -5px; /* Visual adjustment */
+}
+
+.service-card-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 30px; /* 70px gap */
+}
+
+.tag {
+  background-color: var(--color-white);
+  border-radius: 8px;
+  padding: 12px;
+  font-family: var(--font-work-sans);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.1;
+  letter-spacing: -0.54px;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 1024px) {
+  .service-card {
+    flex-direction: column !important;
+    padding: 40px;
+    text-align: center;
+  }
+  .service-card-content {
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-section {
+    padding-top: 80px;
+    padding-bottom: 60px;
+  }
+  .services-intro-title {
+    font-size: 40px;
+  }
+  .service-card-title {
+    font-size: 32px;
+  }
+}
+
+/* CSS for section section:Testimonials */
+.testimonials-section {
+  background-color: var(--color-background-light);
+  padding: 100px 0;
+}
+
+.testimonials-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 120px;
+}
+
+.testimonials-title {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 1.05;
+  letter-spacing: -4.2px;
+  color: var(--color-primary-dark);
+  text-align: center;
+}
+
+.testimonials-content {
+  display: flex;
+  gap: 100px;
+  width: 100%;
+  max-width: 1080px;
+}
+
+.testimonials-roles {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 310px;
+}
+
+.role-item {
+  padding: 20px 30px;
+  border-radius: 8px;
+}
+
+.role-item.active {
+  background-color: var(--color-primary-dark);
+}
+
+.role-item.active .role-text h4 {
+  color: var(--color-white);
+}
+
+.role-item.active .role-text p {
+  color: var(--color-text-light);
+}
+
+.role-text {
+  padding: 20px 0;
+  border-top: 1px solid #7d9276;
+}
+
+.role-item:first-child .role-text {
+  border-top: none;
+}
+
+.role-item.active .role-text {
+  border-top-color: #7d9276;
+}
+
+.role-text h4 {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.05;
+  letter-spacing: -0.81px;
+  color: var(--color-text-muted);
+  margin-bottom: 16px;
+}
+
+.role-text p {
+  font-family: var(--font-work-sans);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.1;
+  letter-spacing: -0.54px;
+  color: var(--color-text-muted);
+}
+
+.testimonials-quote-card {
+  border: 1px solid var(--color-primary-dark);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 50px;
+  flex-grow: 1;
+}
+
+.quote-text {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: -1.35px;
+  color: var(--color-primary-dark);
+  font-style: normal;
+}
+
+.quote-byline {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.quote-avatar {
+  width: 46px;
+  height: 48px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.quote-author {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+  color: var(--color-primary-dark);
+  font-style: normal;
+}
+
+@media (max-width: 1024px) {
+  .testimonials-content {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+  .testimonials-roles {
+    flex-direction: row;
+    width: auto;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+  .role-item {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 60px 0;
+  }
+  .testimonials-title {
+    font-size: 40px;
+  }
+  .quote-text {
+    font-size: 24px;
+  }
+}
+
+/* CSS for section section:ImageBreak */
+.image-break-section {
+  width: 100%;
+  height: 600px;
+  background-image: url('images/da1b9d9a7611a453dcf81bdf037b97ad401d8e58.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .image-break-section {
+    height: 300px;
+  }
+}
+
+/* CSS for section section:Benefits */
+.benefits-section {
+  padding-top: 80px;
+  padding-bottom: 120px;
+}
+
+.benefits-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 160px;
+}
+
+.benefits-title {
+  flex: 1;
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 1.05;
+  letter-spacing: -4.2px;
+  color: var(--color-primary-dark);
+}
+
+.benefits-description {
+  flex: 1;
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+  color: var(--color-primary-dark);
+  padding-top: 10px; /* Visual alignment */
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  border: 1px solid var(--color-primary-dark);
+  padding: 20px 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.benefit-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.benefit-card-title {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.05;
+  letter-spacing: -1.35px;
+  color: var(--color-primary-dark);
+}
+
+.benefit-card-subtitle {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+  color: var(--color-primary-dark);
+}
+
+.benefit-card-text {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+  color: var(--color-primary-dark);
+}
+
+@media (max-width: 1024px) {
+  .benefits-header {
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 80px;
+  }
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits-section {
+    padding-top: 60px;
+    padding-bottom: 80px;
+  }
+  .benefits-title {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:CustomPlanCTA */
+.custom-plan-cta-section {
+  padding: 50px 0;
+}
+
+.custom-plan-cta-container {
+  display: flex;
+  gap: 20px;
+}
+
+.cta-card {
+  flex: 1;
+  background-color: var(--color-primary-dark);
+  color: var(--color-white);
+  border-radius: 20px;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cta-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 470px;
+}
+
+.cta-card-title {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.05;
+  letter-spacing: -1.8px;
+}
+
+.cta-card-text {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+}
+
+.cta-card .btn-light {
+  align-self: flex-start;
+}
+
+.cta-image-wrapper {
+  flex: 1;
+}
+
+.cta-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+@media (max-width: 1024px) {
+  .custom-plan-cta-container {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:ExpertsCTA */
+.experts-cta-section {
+  background-color: var(--color-background-light);
+  padding: 160px 0;
+}
+
+.experts-cta-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 60px;
+}
+
+.experts-cta-title {
+  font-family: var(--font-work-sans);
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 1.05;
+  letter-spacing: -4.2px;
+  color: var(--color-primary-dark);
+  max-width: 1040px;
+}
+
+.btn-large {
+  padding: 24px 30px;
+  border-radius: 88px;
+  font-family: var(--font-dm-sans);
+  font-size: 15px;
+  letter-spacing: -0.3px;
+}
+
+@media (max-width: 768px) {
+  .experts-cta-section {
+    padding: 80px 0;
+  }
+  .experts-cta-title {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:Footer */
+.footer-section {
+  background-color: var(--color-primary-dark);
+  color: var(--color-text-light);
+  padding: 32px 0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  flex: 1;
+}
+
+.footer-logo img {
+  width: 150px; /* Adjusted for reasonable logo size */
+  height: auto;
+}
+
+.footer-tagline {
+  font-family: var(--font-work-sans);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.3;
+  letter-spacing: -0.54px;
+}
+
+.footer-tagline p:first-child {
+  color: var(--color-white);
+}
+
+.footer-right {
+  align-items: flex-end;
+}
+
+.footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.footer-link {
+  font-family: var(--font-work-sans);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: -0.54px;
+  color: var(--color-white);
+}
+
+.footer-copyright {
+  font-family: var(--font-work-sans);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: -0.54px;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .footer-column {
+    align-items: center;
+    text-align: center;
+  }
+  .footer-right {
+    align-items: center;
+  }
+  .footer-nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .footer-copyright {
+    text-align: center;
+  }
+}
+  </style>
+</head>
+<body>
+<header id="header" class="header-section">
+  <div class="container header-container">
+    <a href="#" class="header-logo">
+      <img src="images/I1_228_1_798.svg" alt="Noble Finances Logo">
+    </a>
+    <nav class="header-nav">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#experts-cta" class="btn btn-dark">Book an appointment</a>
+    </nav>
+  </div>
+</header>
+<section id="hero" class="hero-section">
+  <div class="container hero-container">
+    <div class="hero-content">
+      <h1 class="hero-title">Financial Clarity You Can Trust</h1>
+      <p class="hero-subtitle">Trusted financial guidance for every stage of life and business since 1987</p>
+      <a href="#custom-plan-cta" class="btn btn-dark hero-btn">Connect with our experts</a>
+    </div>
+    <div class="hero-image-wrapper">
+      <img src="images/30ca89838aacef8bff03e2f6795db2b153b180f7.png" alt="Illustration of a globe with connection lines" class="hero-image">
+    </div>
+  </div>
+</section>
+<section id="services" class="services-section">
+  <div class="container">
+    <div class="services-intro">
+      <p class="services-intro-label">Services</p>
+      <h2 class="services-intro-title">Let us handle the numbers, <br>so you can handle your success.</h2>
+      <p class="services-intro-subtitle">Serving individuals and small businesses since 1987</p>
+      <a href="#experts-cta" class="btn btn-dark">Schedule a call</a>
+    </div>
+
+    <div class="services-cards-wrapper">
+      <article class="service-card">
+        <div class="service-card-image-wrapper">
+          <img src="images/71c13e83b84b848166e568c0a1a4eb18f7978007.png" alt="Tax preparation illustration" class="service-card-image">
+        </div>
+        <div class="service-card-content">
+          <h3 class="service-card-title">Tax Preparation & Filing</h3>
+          <p class="service-card-description">Accurately prepare and file personal and business tax returns to maximize deductions and ensure compliance.</p>
+          <div class="service-card-tags">
+            <span class="tag">1099 taxes</span>
+            <span class="tag">Dependents</span>
+            <span class="tag">Trust Taxes</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card card-reverse">
+        <div class="service-card-image-wrapper">
+          <img src="images/ab5a98df97ce5b1d0e5405ab0abaaaa5f623a046.png" alt="IRS audit assistance illustration" class="service-card-image">
+        </div>
+        <div class="service-card-content">
+          <h3 class="service-card-title">IRS Audit Assistance</h3>
+          <p class="service-card-description">Offer expert guidance and representation to resolve tax audits and disputes with confidence.</p>
+          <div class="service-card-tags">
+            <span class="tag">1099 taxes</span>
+            <span class="tag">Dependents</span>
+            <span class="tag">Trust Taxes</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card-image-wrapper">
+          <img src="images/fb11598b0ce7b139b2a148fba2e6875f1e85a33b.png" alt="Bookkeeping and accounting illustration" class="service-card-image">
+        </div>
+        <div class="service-card-content">
+          <h3 class="service-card-title">Bookkeeping & Accounting</h3>
+          <p class="service-card-description">Maintain organized financial records and provide clear reports to support business growth and financial health.</p>
+          <div class="service-card-tags">
+            <span class="tag">1099 taxes</span>
+            <span class="tag">Dependents</span>
+            <span class="tag">Trust Taxes</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="testimonials" class="testimonials-section">
+  <div class="container testimonials-container">
+    <h2 class="testimonials-title">Hear From Our Happy Clients</h2>
+    <div class="testimonials-content">
+      <div class="testimonials-roles">
+        <div class="role-item active">
+          <div class="role-text">
+            <h4>Graphic Designer</h4>
+            <p>Ontario, Canada</p>
+          </div>
+        </div>
+        <div class="role-item">
+          <div class="role-text">
+            <h4>Commercial Photographer</h4>
+            <p>Ontario, Canada</p>
+          </div>
+        </div>
+        <div class="role-item">
+          <div class="role-text">
+            <h4>Stylist</h4>
+            <p>Austin Texas</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials-quote-card">
+        <blockquote class="quote-text">"Managing my taxes as a freelancer used to be overwhelming, but Noble Finance made it effortless.”</blockquote>
+        <div class="quote-byline">
+          <img src="images/6ef66531115bee6f626aab84df9811cc7869bfcd.png" alt="Taylor M." class="quote-avatar">
+          <cite class="quote-author">Taylor M., 28 years old</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="image-break" class="image-break-section" aria-label="A person working on a laptop in a cozy setting"></section>
+<section id="benefits" class="benefits-section">
+  <div class="container">
+    <header class="benefits-header">
+      <h2 class="benefits-title">Smart Finance for everyone</h2>
+      <p class="benefits-description">At Noble Finance, we believe that financial confidence should be accessible to everyone—whether you’re a solo entrepreneur, managing a growing family, or running a small business.</p>
+    </header>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <img src="images/2b9587ad8637d21947d3c9fc04668b716ba2fb2d.png" alt="" class="benefit-icon">
+        <h3 class="benefit-card-title">For Freelancers</h3>
+        <p class="benefit-card-subtitle">Simplicity & Control</p>
+        <p class="benefit-card-text">Stay in charge of your income with seamless expense tracking, automated deductions, and smart tax strategies—so you can focus on doing what you love.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="images/499ee695a5ab5e397a0075e48efdf13ad18414b7.png" alt="" class="benefit-icon">
+        <h3 class="benefit-card-title">For Families</h3>
+        <p class="benefit-card-subtitle">Stability & Security</p>
+        <p class="benefit-card-text">From budgeting tools to tax-saving insights, we help you plan for the future, maximize refunds, and keep your household finances running smoothly.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="images/0d81a0a02ca4f61d3caf4677fc54e0971755cb7e.png" alt="" class="benefit-icon">
+        <h3 class="benefit-card-title">For Small Businesses</h3>
+        <p class="benefit-card-subtitle">Stability & Security</p>
+        <p class="benefit-card-text">Effortless bookkeeping, payroll solutions, and expert-backed tax support—so you can spend less time on finances and more time scaling your business.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="custom-plan-cta" class="custom-plan-cta-section">
+  <div class="container custom-plan-cta-container">
+    <div class="cta-card">
+      <div class="cta-card-content">
+        <h2 class="cta-card-title">A custom built plan for you</h2>
+        <p class="cta-card-text">At Noble Finances, we believe that tax filing should be seamless, accurate, and stress-free. Our approach is centered on three key pillars: simplicity, accuracy, and security.</p>
+        <a href="#services" class="btn btn-light">Learn More</a>
+      </div>
+    </div>
+    <div class="cta-image-wrapper">
+      <img src="images/42f4a71db8e56bffdfe1475802f66400ab29a49b.png" alt="Wooden blocks forming a staircase" class="cta-image">
+    </div>
+  </div>
+</section>
+<section id="experts-cta" class="experts-cta-section">
+  <div class="container experts-cta-container">
+    <h2 class="experts-cta-title">We believe that tax filing should be seamless, accurate, and stress-free. Get started with Noble Finance today!</h2>
+    <a href="#" class="btn btn-dark btn-large">Connect with our experts</a>
+  </div>
+</section>
+<footer id="footer" class="footer-section">
+  <div class="container footer-container">
+    <div class="footer-column footer-left">
+      <a href="#" class="footer-logo">
+        <img src="images/I1_313_1_765.svg" alt="Noble Finances Logo">
+      </a>
+      <div class="footer-tagline">
+        <p>Financial Clarity You Can Trust</p>
+        <p>Trusted financial guidance for every stage of life and business since 1987</p>
+      </div>
+    </div>
+    <div class="footer-column footer-right">
+      <nav class="footer-nav">
+        <a href="#services" class="footer-link">Services</a>
+        <a href="#experts-cta" class="btn btn-light">Book An Appointment</a>
+      </nav>
+      <p class="footer-copyright">© 2025 All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

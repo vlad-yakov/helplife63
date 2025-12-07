@@ -1,0 +1,34 @@
+Dev{'выполнить для запуска локального сервера' : 'python manage.py runserver';
+}
+Prod{
+'выполнить перед выгрузкой на сервер : 'python manage.py collectstatic';
+
+}
+DB{
+	'учетка джанго';
+	'user' : 'superadm';
+	'password' : '8rakhrr95';
+	'созданный суперпользователь для БД';
+	'user' : 'rrradm';
+	'password' : '250mat27';
+	'бд в beget моей';
+	'vladiajt_mopping';
+	'rakh&RR5478';
+	'beget Рафиса';
+	'raxmate4_hlplf';
+	'rakh&RR5478';
+	
+    'ENGINE': 'django.db.backends.postgresql;
+    'NAME': 'mopping';
+    'USER': 'postgres';
+	'PASSWORD': '35f5d';
+    'HOST': 'localhost';
+    'PORT': '5432';
+	
+}
+
+DBmigrate{
+	'сгенерировать файл новой миграции' : 'python manage.py makemigrations';
+	'применить изменения по скрипту' : 'python manage.py migrate';
+	
+}
